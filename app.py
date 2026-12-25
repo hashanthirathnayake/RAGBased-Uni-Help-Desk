@@ -5,7 +5,7 @@ from llm import ask_llm
 from rag import search
 
 st.set_page_config(page_title="University Help Desk", page_icon="🎓")
-st.title("University Help Desk")
+st.title("🎓University Help Desk")
 st.caption("Ask about attendance, fees, exams, the library or the hostel.")
 
 
