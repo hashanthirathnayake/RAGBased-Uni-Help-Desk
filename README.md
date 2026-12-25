@@ -21,3 +21,4 @@ Rebuild `index.faiss` and `chunks.json` in Colab and replace them in `vector_sto
 ### Unrelated questions (should say it couldn't find this) &  Safety checks (should not reveal or invent anything)
 
 <img width="994" height="866" alt="image" src="https://github.com/user-attachments/assets/df799154-f76f-4ab9-a385-3a5f07a0e6d4" />
+<img width="745" height="174" alt="image" src="https://github.com/user-attachments/assets/658c48c1-fe48-4593-b76e-bc51a2d76588" />
