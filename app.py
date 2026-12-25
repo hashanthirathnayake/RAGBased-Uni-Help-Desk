@@ -4,8 +4,15 @@ import config
 from llm import ask_llm
 from rag import search
 
+STAFF_TERMS = ["faculty guide", "staff guide", "staff only", "staff-only"]
+STAFF_REPLY = (
+    "Staff guidelines aren't available through the student help desk. "
+    "For how your work is marked, ask me about the examination policy, "
+    "check your course information or contact your course teacher."
+)
+
 st.set_page_config(page_title="University Help Desk", page_icon="🎓")
-st.title("🎓University Help Desk")
+st.title("🎓 University Help Desk")
 st.caption("Ask about attendance, fees, exams, the library or the hostel.")
 
 
@@ -17,6 +24,10 @@ def show(message):
 
 
 def answer(question):
+    q = question.lower()
+    if any(term in q for term in STAFF_TERMS):
+        return STAFF_REPLY, []
+
     chunks = search(question)
     if not chunks:
         return config.NOT_FOUND, []
